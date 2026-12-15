@@ -1,0 +1,36 @@
+# The Keeler Property
+
+> Wedding and event venue on a private 40-acre country estate in west Jacksonville, Florida: a covered bridge over a pond and a 9,500 sq ft lakeside red barn for weddings (starting at $5,000), Christmas parties, birthday parties, gender reveals, baby showers and other celebrations, for up to 300 guests.
+
+- Address: 17255 Normandy Blvd, Jacksonville, FL 32234
+- Phone: (904) 535-7127
+- Email: info@thekeelerproperty.com
+- Tours: by appointment
+- Google rating: 4.8 (83 reviews)
+- Capacity: up to 300 guests, seated, indoors or outdoors
+- Spaces: covered bridge (ceremony), red barn (reception, 9,500 sq ft), pond, open field, bridal suite with vanity wall and relaxation area
+- Location: about 30 minutes from downtown Jacksonville, off I-10 and I-295; several hotels within 15 minutes
+
+## Pricing
+- Weddings start at $5,000.
+- Christmas parties, birthday parties, gender reveals, baby showers and other events: contact the venue with your date and guest count for a quote.
+- Optional services (ceremony benches, tables and chairs, day-of coordination): ask the venue for details.
+
+## Policies
+- One-third due to reserve the date; balance due 30 days before the event.
+- Wedding hours: Fri & Sat 11 a.m.–11 p.m.; Sun 12 p.m.–10 p.m.
+- Licensed, insured outside vendors welcome; tables, chairs and linens through the venue's preferred vendor.
+- Bring your own caterer or use the preferred list; alcohol permitted, caterers can provide bar service.
+- Amplified music indoors and outdoors. Decorate as you like. Wheelchair accessible.
+
+## Events
+Weddings, plus Christmas and holiday parties, birthday parties, gender reveals, baby showers, bridal showers, engagement parties, rehearsal dinners, elopements, anniversaries, retirements, graduation parties and corporate gatherings. See https://rgwebd.github.io/thekeelerproperty-preview/celebrations.html. For non-wedding events, contact the venue for a quote.
+
+## Pages
+- [Home](https://rgwebd.github.io/thekeelerproperty-preview/)
+- [The Property](https://rgwebd.github.io/thekeelerproperty-preview/venue.html): covered bridge, pond, red barn, bridal suite, grounds
+- [Weddings](https://rgwebd.github.io/thekeelerproperty-preview/weddings.html): weddings start at $5,000; your day, coordination
+- [Events & Celebrations](https://rgwebd.github.io/thekeelerproperty-preview/celebrations.html): Christmas parties, birthday parties, gender reveals, baby showers and more
+- [Gallery](https://rgwebd.github.io/thekeelerproperty-preview/gallery.html)
+- [FAQ](https://rgwebd.github.io/thekeelerproperty-preview/faq.html)
+- [Contact](https://rgwebd.github.io/thekeelerproperty-preview/contact.html)
